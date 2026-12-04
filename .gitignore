@@ -1,0 +1,9 @@
+.env
+.env.*
+!.env.example
+/blood_donor_private_storage/
+/private_storage/
+/uploads/
+/*.log
+Thumbs.db
+.DS_Store
